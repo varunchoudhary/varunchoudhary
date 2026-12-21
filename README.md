@@ -13,6 +13,7 @@ I’m a software engineer. I build distributed systems for commerce and tools th
 
 | Project | What it does |
 | --- | --- |
+| **Kinetic Precision** | An AI research app for traders. Scan Indian and US stocks, check portfolio risk, and test trade ideas with paper trading. |
 | [LetzBurn](https://letzburn.com/) | An iOS meal tracker. Type “dal and roti” and you can adjust the portion of each food separately before saving. |
 | [SWE Interview Hub](https://github.com/varunchoudhary/swe-interview-hub) | A React and Vite app that pairs an eight-week interview plan with a tracker for applications, interview rounds, and follow-ups. |
 | [SenseAgri](https://github.com/varunchoudhary/SenseAgri) | A JavaScript project that brings crop price forecasts and local market data together. |
